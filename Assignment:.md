@@ -33,15 +33,15 @@ body of the class };
 
 
  Difference between primitive and non primitive data types in java? 
- Primitive Data Types:
-boolean
-byte
-short
-char
-int
-long
-float
-double
+        Primitive Data Types:
+         boolean
+      byte
+           short
+      char
+         int
+            long
+                    float
+                        double
 
 
 Non primitive datatypes
