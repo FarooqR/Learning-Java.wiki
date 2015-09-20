@@ -1,15 +1,18 @@
  What is object in java? 
-                    Object is an instance of a class.An entity that has state and behavior is known as an object. e.g chair, bike, marker, pen,The example of integible object is banking system.
+                    
+Object is an instance of a class.An entity that has state and behavior is known as an object. e.g chair, bike, marker, pen,The example of integible object is banking system.
 
 
 
 What is class? 
-                A class is used to define the characteristics of objects. It is used as model to creating different object same type .The class keyword is used to declared a class .It is a template or blueprint from which objects are created.
+                
+A class is used to define the characteristics of objects. It is used as model to creating different object same type .The class keyword is used to declared a class .It is a template or blueprint from which objects are created.
     class identifier {
 
 body of the class };
          
-          Difference between class and object in Java? 
+          
+Difference between class and object in Java? 
 
 
  *Class is a group of similar objects.
