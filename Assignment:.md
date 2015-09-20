@@ -38,7 +38,7 @@ Difference between class and object in Java?
  Difference between primitive and non primitive data types in java? 
       
 
-  Primitive Data Types:
+**  Primitive Data Types:**
          boolean
       byte
            short
@@ -49,7 +49,7 @@ Difference between class and object in Java?
                         double
 
 
-Non primitive datatypes
+**Non primitive datatypes**
 
  Non-primitive data types are not defined by the programming 
          language.They are sometimes called "reference variables," or 
