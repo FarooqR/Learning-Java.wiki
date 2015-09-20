@@ -33,7 +33,9 @@ body of the class };
 
 
  Difference between primitive and non primitive data types in java? 
-        Primitive Data Types:
+      
+
+  Primitive Data Types:
          boolean
       byte
            short
