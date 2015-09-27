@@ -1,6 +1,7 @@
    What is Modifier?
 
 **  Modifiers**
+
 Modifiers are keywords that are added to change meaning of a definition. In Java, modifiers are catagorized into two types,
 
   1.Access control modifier
@@ -67,6 +68,7 @@ Types of java constructors
 **There are two types of constructors:**
 
  1.Default constructor (no-arg constructor)
+
  2.Parameterized constructor
 
 
